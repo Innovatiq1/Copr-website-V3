@@ -73,6 +73,12 @@ export default function RootLayout({
           gtag('js', new Date());
           gtag('config', 'G-6P7TMDL8DF');
         `}</Script>
+        {/* Ahrefs Web Analytics */}
+        <Script
+          src="https://analytics.ahrefs.com/analytics.js"
+          data-key="EQ1p58qJKoRXf+NK0jh5AA"
+          strategy="afterInteractive"
+        />
       </head>
       <body className="antialiased font-[family-name:var(--font-sans)]">
         {/* Google Tag Manager (noscript) */}

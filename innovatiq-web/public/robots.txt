@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /admin/
 Disallow: /api/
 
-Sitemap: https://innovatiq.com.sg/sitemap.xml
+Sitemap: https://www.innovatiq.com.sg/sitemap.xml

@@ -11,7 +11,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://innovatiq.com.sg'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.innovatiq.com.sg'),
   title: "Innovatiq Technologies | AI-Powered Digital Transformation",
   description: "Innovatiq Technologies delivers cutting-edge IT solutions, cloud services, cyber security, and digital transformation services across Singapore, India, and Malaysia.",
   keywords: "IT solutions, digital transformation, cloud services, cyber security, managed IT, Singapore",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Innovatiq Technologies",
     description: "AI-Powered Digital Transformation & IT Solutions",
-    url: "https://innovatiq.com.sg",
+    url: "https://www.innovatiq.com.sg",
     siteName: "Innovatiq Technologies",
     images: [
       {

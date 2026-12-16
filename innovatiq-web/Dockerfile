@@ -14,7 +14,7 @@ RUN npm ci
 FROM base AS builder
 # NEXT_PUBLIC_* vars are inlined at build time, so the public site URL must be
 # provided here (not at runtime). Defaults to the production domain.
-ARG NEXT_PUBLIC_SITE_URL=https://innovatiq.com.sg
+ARG NEXT_PUBLIC_SITE_URL=https://www.innovatiq.com.sg
 ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL
 ENV NEXT_TELEMETRY_DISABLED=1
 COPY --from=deps /app/node_modules ./node_modules

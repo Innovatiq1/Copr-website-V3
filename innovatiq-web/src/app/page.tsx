@@ -12,11 +12,11 @@ export const metadata: Metadata = {
   title: 'Innovatiq Technologies | AI-Powered Digital Transformation',
   description: 'Innovatiq Technologies delivers AI-powered Digital Transformation, Managed IT Services, Cloud, Cyber Security, CRM, HRMS, LMS, and enterprise software solutions.',
   keywords: 'AI-Powered Patch Management System, AI Training Management System, AI Solutions Singapore, AI-Powered Managed IT Services, AI-Powered Cloud Services, AI-Powered Cyber Security, Enterprise Software, AI-Powered CRM Software, AI-Powered ATS Software, AI-Powered Learning Management System',
-  alternates: { canonical: 'https://innovatiq.com.sg/' },
+  alternates: { canonical: 'https://www.innovatiq.com.sg/' },
   openGraph: {
     title: 'AI-Powered IT Solutions | Innovatiq Technologies',
     description: 'Accelerate business growth with AI-powered Digital Transformation, Cloud, Cyber Security, Managed IT Services, CRM, HRMS, and Learning Solutions.',
-    url: 'https://innovatiq.com.sg/',
+    url: 'https://www.innovatiq.com.sg/',
     siteName: 'Innovatiq Technologies',
     images: [{ url: '/logo/logo.png', width: 1200, height: 630, alt: 'Innovatiq Technologies' }],
     type: 'website',
@@ -33,19 +33,19 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'Organization',
-      '@id': 'https://innovatiq.com.sg/#organization',
+      '@id': 'https://www.innovatiq.com.sg/#organization',
       name: 'Innovatiq Technologies',
-      url: 'https://innovatiq.com.sg',
-      logo: 'https://innovatiq.com.sg/logo/logo.png',
+      url: 'https://www.innovatiq.com.sg',
+      logo: 'https://www.innovatiq.com.sg/logo/logo.png',
       email: 'info@innovatiq.com.sg',
       telephone: '+6567420955',
       sameAs: [],
     },
     {
       '@type': 'LocalBusiness',
-      '@id': 'https://innovatiq.com.sg/#localbusiness',
+      '@id': 'https://www.innovatiq.com.sg/#localbusiness',
       name: 'Innovatiq Technologies',
-      url: 'https://innovatiq.com.sg',
+      url: 'https://www.innovatiq.com.sg',
       telephone: '+6567420955',
       email: 'info@innovatiq.com.sg',
       address: {
@@ -58,15 +58,15 @@ const jsonLd = {
     },
     {
       '@type': 'WebSite',
-      '@id': 'https://innovatiq.com.sg/#website',
-      url: 'https://innovatiq.com.sg',
+      '@id': 'https://www.innovatiq.com.sg/#website',
+      url: 'https://www.innovatiq.com.sg',
       name: 'Innovatiq Technologies',
-      publisher: { '@id': 'https://innovatiq.com.sg/#organization' },
+      publisher: { '@id': 'https://www.innovatiq.com.sg/#organization' },
     },
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://innovatiq.com.sg' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.innovatiq.com.sg' },
       ],
     },
   ],

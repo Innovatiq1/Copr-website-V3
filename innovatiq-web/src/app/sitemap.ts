@@ -3,7 +3,10 @@ import { connectDB } from '@/lib/mongodb';
 import Blog from '@/models/Blog';
 import Career from '@/models/Career';
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://innovatiq.com.sg';
+// Regenerate at most once an hour, so new blogs and careers appear without a redeploy.
+export const revalidate = 3600;
+
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.innovatiq.com.sg';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -16,6 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE_URL}/awards`,                                              priority: 0.7,  changeFrequency: 'monthly' },
     { url: `${BASE_URL}/join-us`,                                             priority: 0.7,  changeFrequency: 'monthly' },
     { url: `${BASE_URL}/privacy-policy`,                                      priority: 0.3,  changeFrequency: 'yearly' },
+    { url: `${BASE_URL}/skilleracourses`,                                     priority: 0.7,  changeFrequency: 'monthly' },
 
     // Products
     { url: `${BASE_URL}/products`,                                            priority: 0.9,  changeFrequency: 'monthly' },
@@ -61,8 +65,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
       changeFrequency: 'weekly' as const,
     }));
-  } catch {
-    // If DB is unavailable during build, fall back to static routes only
+  } catch (err) {
+    // If the DB is unavailable, fall back to static routes only, but log it so it is not silent
+    console.error('[sitemap] Could not load blogs/careers, sitemap has static pages only:', err);
   }
 
   return [...staticRoutes, ...blogRoutes, ...careerRoutes];

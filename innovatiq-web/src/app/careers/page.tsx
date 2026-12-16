@@ -9,11 +9,11 @@ export const metadata: Metadata = {
   title: 'Careers at Innovatiq Technologies | AI & IT Jobs Singapore',
   description: 'Join Innovatiq Technologies and build your career in AI, Cloud Computing, Cyber Security, Software Development, and Digital Transformation. Apply today.',
   keywords: 'Innovatiq Careers, IT Jobs Singapore, AI Careers, Software Developer Jobs, Cloud Computing Jobs, Cyber Security Careers, Digital Transformation Careers, Technology Careers Singapore, Managed IT Jobs, Innovatiq Technologies',
-  alternates: { canonical: 'https://innovatiq.com.sg/careers' },
+  alternates: { canonical: 'https://www.innovatiq.com.sg/careers' },
   openGraph: {
     title: 'AI & IT Careers | Innovatiq Technologies',
     description: 'Join Innovatiq Technologies and build your career with AI-powered software, cloud, cybersecurity, and digital transformation solutions.',
-    url: 'https://innovatiq.com.sg/careers',
+    url: 'https://www.innovatiq.com.sg/careers',
     siteName: 'Innovatiq Technologies',
     images: [{ url: '/logo/logo.png', width: 1200, height: 630, alt: 'Innovatiq Technologies' }],
     type: 'website',
@@ -30,17 +30,17 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'Organization',
-      '@id': 'https://innovatiq.com.sg/#organization',
+      '@id': 'https://www.innovatiq.com.sg/#organization',
       name: 'Innovatiq Technologies',
-      url: 'https://innovatiq.com.sg',
-      logo: 'https://innovatiq.com.sg/logo/logo.png',
+      url: 'https://www.innovatiq.com.sg',
+      logo: 'https://www.innovatiq.com.sg/logo/logo.png',
     },
     {
       '@type': 'JobPosting',
-      '@id': 'https://innovatiq.com.sg/careers#jobposting',
+      '@id': 'https://www.innovatiq.com.sg/careers#jobposting',
       title: 'Various IT & AI Positions',
       description: 'Join Innovatiq Technologies and build your career in AI, Cloud Computing, Cyber Security, Software Development, and Digital Transformation.',
-      hiringOrganization: { '@id': 'https://innovatiq.com.sg/#organization' },
+      hiringOrganization: { '@id': 'https://www.innovatiq.com.sg/#organization' },
       jobLocation: {
         '@type': 'Place',
         address: {
@@ -53,8 +53,8 @@ const jsonLd = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://innovatiq.com.sg' },
-        { '@type': 'ListItem', position: 2, name: 'Careers', item: 'https://innovatiq.com.sg/careers' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.innovatiq.com.sg' },
+        { '@type': 'ListItem', position: 2, name: 'Careers', item: 'https://www.innovatiq.com.sg/careers' },
       ],
     },
   ],

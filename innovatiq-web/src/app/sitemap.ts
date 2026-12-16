@@ -3,7 +3,7 @@ import { connectDB } from '@/lib/mongodb';
 import Blog from '@/models/Blog';
 import Career from '@/models/Career';
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://innovatiq.com.sg';
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.innovatiq.com.sg';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [

@@ -11,3 +11,5 @@ tunnel.js
 
 # User uploaded files
 innovatiq-web/public/uploads/
+config.bat
+node_modules

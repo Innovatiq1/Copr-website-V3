@@ -135,9 +135,10 @@ export default function Chatbot() {
         body: JSON.stringify(details),
       });
       const data = await res.json();
+      if (!res.ok || !data || typeof data.id !== 'string') throw new Error('Invalid chat response');
       localStorage.setItem(SESSION_KEY, data.id);
       setSessionId(data.id);
-      setMessages(data.messages || []);
+      setMessages(Array.isArray(data.messages) ? data.messages : []);
       setInput('');
       setStep('chat');
     } catch { /* silent */ }
@@ -192,6 +193,7 @@ export default function Chatbot() {
         }
         if (!res.ok) return;
         const data = await res.json();
+        if (!data || !Array.isArray(data.messages)) return;
         setMessages((prev) => {
           if (data.messages.length === prev.length) return prev;
           // If the widget is closed and new admin messages arrived, show the unread dot.
